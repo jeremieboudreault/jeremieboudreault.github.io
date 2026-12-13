@@ -17,6 +17,7 @@ Current lab members
 - **Noah Rivest** (2026): Fall undergraduate trainee, CRM-ISM scholar
 - **André-Anne Lavoie** (2025–): M. Sc. student, NSERC scholar [*Co-supervision*]
 - **Sandrine Gagnon** (2025–): M. Sc. student, CIHR scholar [*Co-supervision*]
+- **Justine St-Arnaud** (2026–): M. Sc. student, CIHR scholar [*Co-supervision*]
 
 Past members
 ----------
