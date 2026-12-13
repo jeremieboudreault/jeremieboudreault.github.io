@@ -10,28 +10,26 @@ Upcoming talks
 
 📧 Email me at jeremie [dot] boudreault [dot] 1 [at] ulaval [dot] ca to schedule a talk.
 
-1. F Lamothe¹ & **J Boudreault**¹ (2026) [Surveillance des impacts sanitaires de la chaleur au Québec : innovations méthodologiques
-et résultats récents](https://calendrier.umontreal.ca/activite/surveillance-des-impacts-sanitaires-de-la-chaleur-au-quebec) Séminaire en surveillance de l'ESPUM. 2026/11/12. En ligne **[Invited speaker]**
+1. **J Boudreault** (2026) [L'apprentissage machine pour mieux comprendre les risques climatiques affectant la santé publique](https://www.inspq.qc.ca/epidemiologie-de-terrain), Conférences web en épidémiologie de terrain. 2026/12/16. En ligne. **[Invited speaker]**
 
-2. **J Boudreault** (2026) [Estimating climate-health impacts leveraging various data sources and advanced modelling approaches](https://www.mcgill.ca/epi-biostat-occh/channels/event/estimating-climate-health-impacts-leveraging-various-data-sources-and-advanced-modelling-approaches-375575). McGill Epidemiology Seminar Series. 2026/11/23. Montréal, QC, Canada.  **[Invited speaker]**
+2. **J Boudreault**, N Rivest, AA Lavoie, S Gagnon, F Lamothe, E Lavigne, F Chebana  (2027) [Impacts sanitaires, coûts et adaptation aux températures estivales et hivernales au Québec : résultats du projet ISEPACQ](https://www.ouranos.ca/fr/symposium-accueil), Symposum Ouranos. 2027/01/25. Québec, QC, Canada.
 
-3. **J Boudreault** (2026) [L'apprentissage machine pour mieux comprendre les risques climatiques affectant la santé publique](https://www.inspq.qc.ca/epidemiologie-de-terrain), Conférences web en épidémiologie de terrain. 2026/12/16. En ligne. **[Invited speaker]**
-
-4. **J Boudreault**, N Rivest, AA Lavoie, S Gagnon, F Lamothe, E Lavigne, F Chebana  (2027) [Impacts sanitaires, coûts et adaptation aux températures estivales et hivernales au Québec : résultats du projet ISEPACQ](https://www.ouranos.ca/fr/symposium-accueil), Symposum Ouranos. 2027/01/25. Québec, QC, Canada.
-
-5. **J Boudreault** (2027) *Titre à venir*, Séminaire de statistique de l'Université Laval. 2027/02/18. Québec, QC, Canada. **[Invited speaker]**
+3. **J Boudreault** (2027) [Évaluation de la performance des modèles prédictifs en santé-climat](https://www.fsg.ulaval.ca/departements/departement-de-mathematiques-et-de-statistique), Séminaire du département de statistique de l'Université Laval. 2027/03/11. Québec, QC, Canada. **[Invited speaker]**
 
 
 
 Past talks
 -------------------
 
+46. F Lamothe¹ & **J Boudreault**¹ (2026) [Surveillance des impacts sanitaires de la chaleur au Québec : innovations méthodologiques
+et résultats récents](https://calendrier.umontreal.ca/activite/surveillance-des-impacts-sanitaires-de-la-chaleur-au-quebec) Séminaire en surveillance de l'ESPUM. 2026/11/12. En ligne **[Invited speaker]**
 
-45. **J Boudreault**, L Mayer, G Allameh, C Truswell, D Perry, S Weichenthal, J Baumgartner (2026) [Estimating the effects of wildfires and extreme temperatures on pharmaceuticals claims in Canada](https://climatehealth.utoronto.ca/conference-panel-before-mortality-innovative-methods-for-assessing-climate-health-impacts/), 2026 Climate & Health conference. 2026/10/23. Toronto, ON, Canada.
+45. **J Boudreault** (2026) [Estimating climate-health impacts leveraging various data sources and advanced modelling approaches](https://www.mcgill.ca/epi-biostat-occh/channels/event/estimating-climate-health-impacts-leveraging-various-data-sources-and-advanced-modelling-approaches-375575). McGill Epidemiology Seminar Series. 2026/11/23. Montréal, QC, Canada.  **[Invited speaker]**
 
-44. **J Boudreault**, N Rivest\*, F Lamothe, E Lavigne¹, C Campagna, F Chebana (2026) [Net increase in temperature-related mortality under climate change scenarios: results from projected heatwaves and cold spells in Quebec, Canada](https://www.isee26.org/), International Society for Environmental Epidemiology. 2026/08/30. Munich, Germany. [Poster]
 
-43. E Lavigne, S Dixon, P Wilk, **J Boudreault**, K Clemens (2026) [Urban Climate Adaptation: Green Space and Air Conditioning Attenuate Heat-Related Medical Emergencies in Ontario, Canada.](https://www.isee26.org/), International Society for Environmental Epidemiology. 2026/08/30. Munich, Germany. [Poster]
+44. **J Boudreault**, L Mayer, G Allameh, C Truswell, D Perry, S Weichenthal, J Baumgartner (2026) [Estimating the effects of wildfires and extreme temperatures on pharmaceuticals claims in Canada](https://climatehealth.utoronto.ca/conference-panel-before-mortality-innovative-methods-for-assessing-climate-health-impacts/), 2026 Climate & Health conference. 2026/10/23. Toronto, ON, Canada.
+
+43. **J Boudreault**, N Rivest\*, F Lamothe, E Lavigne, C Campagna, F Chebana (2026) [Net increase in temperature-related mortality under climate change scenarios: results from projected heatwaves and cold spells in Quebec, Canada](http://doi.org/10.1097/01.EE9.0001297616.03169.eb), International Society for Environmental Epidemiology. 2026/08/30. Munich, Germany. [Poster]
 
 42. **J Boudreault** (2026) [Machine learning for tackling climate-health risks](https://ai4ph-hrtp.ca/ai4ph-summer-institute/), AI4PH Research and Implementation Symposium. 2026/07/20. Montréal, QC, Canada.
 
@@ -53,7 +51,7 @@ Past talks
 
 34. **J Boudreault**, KE McLean, SB Henderson (2025) [Médicaments, mortalité et dôme de chaleur : qu’est-ce que l’IA peut apporter ?](https://www.rqrm.ca/2025/01/31/14e-edition-du-colloque-annuel-du-rqrm/), Réseau québécois de recherche sur les médicaments, 2025/06/10. Montréal, QC, Canada.  **[Invited speaker]**
 
-33. **J Boudreault**, E Lavigne, C Campagna, F Chebana (2025) [Chaleur extrême au Québec: Fardeau sanitaire et économique, actuel et futur](https://www.ouranos.ca/fr/webinaires/chaleur-extreme-quebec), Webinaire Ouranos, 2025/05/14. En ligne. **[Invited speaker]**
+33. **J Boudreault** (2025) [Chaleur extrême au Québec: Fardeau sanitaire et économique, actuel et futur](https://www.ouranos.ca/fr/webinaires/chaleur-extreme-quebec), Webinaire Ouranos, 2025/05/14. En ligne. **[Invited speaker]**
 
 32. **J Boudreault** (2025) Changements climatiques : la recherche scientifique pour mieux comprendre et s’adapter, Association des retraités de l'éducation du Québec. 2025/04/25. Saguenay, QC, Canada. **[Invited speaker]**
 
@@ -65,11 +63,11 @@ Past talks
 
 28. **J Boudreault**, E Lavigne, C Campagna, F Chebana (2024) [Assessing historical and projected heat-related health burden and associated costs with climate and demographic data](https://www.agu.org/annual-meeting), AGU annual meeting, 2024/12/11. Washington, DC, United States. [Poster]
 
-27. **J Boudreault**, C Campagna, F Chebana (2024) [L'IA en santé environnementale: cas d'étude avec la chaleur extrême](https://www.santepubliquefrance.fr/a-propos/evenements/l-intelligence-artificielle-en-sante-environnement-au-dela-de-la-boite-noire-applications-perspectives-et-enjeux), Séminaire IA et SE de Santé publique France, 2024/11/21. Paris, France. **[Invited speaker]**
+27. **J Boudreault** (2024) [L'IA en santé environnementale: cas d'étude avec la chaleur extrême](https://www.santepubliquefrance.fr/a-propos/evenements/l-intelligence-artificielle-en-sante-environnement-au-dela-de-la-boite-noire-applications-perspectives-et-enjeux), Séminaire IA et SE de Santé publique France, 2024/11/21. Paris, France. **[Invited speaker]**
 
-26. **J Boudreault**, E Lavigne, C Campagna, F Chebana (2024) [Estimating the health impacts of extreme heat and associated economic costs using data science approaches](https://www.sfu.ca/stat-actsci/research/seminars/24-25Seminars/jeremie-boudreault.html), SFU statistics and actuarial science seminars, 2024/11/15. Burnaby, BC, Canada. **[Invited speaker]**
+26. **J Boudreault** (2024) [Estimating the health impacts of extreme heat and associated economic costs using data science approaches](https://www.sfu.ca/stat-actsci/research/seminars/24-25Seminars/jeremie-boudreault.html), SFU statistics and actuarial science seminars, 2024/11/15. Burnaby, BC, Canada. **[Invited speaker]**
 
-25. **J Boudreault**, C Campagna, F Chebana (2024) [Predicting heat-related mortality and morbidity using machine and deep learning methods](https://spph.ubc.ca/programs/msc-oeh/oeh-seminars/), UBC Occupational and Environmental Hygiene Seminars, 2024/11/8. Vancouver, BC, Canada. **[Invited speaker]**
+25. **J Boudreault** (2024) [Predicting heat-related mortality and morbidity using machine and deep learning methods](https://spph.ubc.ca/programs/msc-oeh/oeh-seminars/), UBC Occupational and Environmental Hygiene Seminars, 2024/11/8. Vancouver, BC, Canada. **[Invited speaker]**
 
 24. **J Boudreault**, KE McLean, SB Henderson (2024) [Unpacking the relationship between medications and mortality risk during extreme heat: a machine learning approach](http://www.bccdc.ca/our-research), BCCDC research week, 2024/10/30. Vancouver, BC, Canada. 
 
@@ -81,13 +79,13 @@ Past talks
 
 20. **J Boudreault**, C Campagna, F Chebana (2024) Impacts sanitaires et économiques des chaleurs extrêmes grâce à la science des données. Symposium des programmes sur mesure de l'INRS, 2024/03/25. Québec, QC, Canada.
 
-19. **J Boudreault**, C Campagna, F Chebana (2024) [Prédiction de la mortalité et morbidité liées à la chaleur extrême avec apprentissage automatique et profond](https://cimmul.fsg.ulaval.ca/event/seminaire-du-cimmul-quantact-jeremie-boudreault/). Séminaire conjoint Quantact et CIMMUL de l'Université Laval, 2024/01/19. Québec, QC, Canada. **[Invited speaker]**
+19. **J Boudreault** (2024) [Prédiction de la mortalité et morbidité liées à la chaleur extrême avec apprentissage automatique et profond](https://cimmul.fsg.ulaval.ca/event/seminaire-du-cimmul-quantact-jeremie-boudreault/). Séminaire conjoint Quantact et CIMMUL de l'Université Laval, 2024/01/19. Québec, QC, Canada. **[Invited speaker]**
 
 18. **J Boudreault**, C Campagna, F Chebana (2023) [Modèles d’apprentissage automatique pour la vigie sanitaire des effets de la chaleur extrême sur la santé](https://www.inspq.qc.ca/jasp/communications-affichees). 26es Journées annuelles de santé publique (JASP) du Québec, 27/11/2023. Québec, QC, Canada. [Poster]
 
-17. **J Boudreault**, C Campagna, F Chebana (2023) [Modèles de prédiction des impacts sanitaires de la chaleur avec apprentissage automatique](https://espum.umontreal.ca/lespum/evenements/evenement/news/eventDetail/Event/modeles-de-prediction-des-impacts-sanitaires-de-la-chaleur-avec-apprentissage-automatique-1/). Séminaire en surveillance épidémiologique de l'EPSUM, 16/11/2023. En ligne. **[Invited speaker]**
+17. **J Boudreault** (2023) [Modèles de prédiction des impacts sanitaires de la chaleur avec apprentissage automatique](https://espum.umontreal.ca/lespum/evenements/evenement/news/eventDetail/Event/modeles-de-prediction-des-impacts-sanitaires-de-la-chaleur-avec-apprentissage-automatique-1/). Séminaire en surveillance épidémiologique de l'EPSUM, 16/11/2023. En ligne. **[Invited speaker]**
 
-16.  **J Boudreault** *et al.* (2023) [L'intelligence artificielle pour mieux comprendre et prévoir les impacts des événements météorologiques extrêmes](https://iid.ulaval.ca/evenements/reseautage-wai-layer-meetup-quebec/). .Layer & WAI Machine Learning meetup, 11/08/2023. Québec, QC, Canada. **[Invited speaker]**
+16.  **J Boudreault** (2023) [L'intelligence artificielle pour mieux comprendre et prévoir les impacts des événements météorologiques extrêmes](https://iid.ulaval.ca/evenements/reseautage-wai-layer-meetup-quebec/). .Layer & WAI Machine Learning meetup, 11/08/2023. Québec, QC, Canada. **[Invited speaker]**
 
 15. **J Boudreault**, C Campagna, F Chebana (2023) [Does machine and deep learning outperform statistical models in predicting the health effects of extreme heat?](https://ssc.ca/en/meetings/annual/2023-ssc-annual-meeting-ottawa). Statistical Society of Canada (SSC) 2023 annual meeting, 29/05/2023. Ottawa, ON, Canda.
 
