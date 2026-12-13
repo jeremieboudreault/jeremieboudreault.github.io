@@ -21,10 +21,11 @@ Upcoming talks
 Past talks
 -------------------
 
-46. F Lamothe¹ & **J Boudreault**¹ (2026) [Surveillance des impacts sanitaires de la chaleur au Québec : innovations méthodologiques
-et résultats récents](https://calendrier.umontreal.ca/activite/surveillance-des-impacts-sanitaires-de-la-chaleur-au-quebec) Séminaire en surveillance de l'ESPUM. 2026/11/12. En ligne **[Invited speaker]**
 
-45. **J Boudreault** (2026) [Estimating climate-health impacts leveraging various data sources and advanced modelling approaches](https://www.mcgill.ca/epi-biostat-occh/channels/event/estimating-climate-health-impacts-leveraging-various-data-sources-and-advanced-modelling-approaches-375575). McGill Epidemiology Seminar Series. 2026/11/23. Montréal, QC, Canada.  **[Invited speaker]**
+46. **J Boudreault** (2026) [Estimating climate-health impacts leveraging various data sources and advanced modelling approaches](https://www.mcgill.ca/epi-biostat-occh/channels/event/estimating-climate-health-impacts-leveraging-various-data-sources-and-advanced-modelling-approaches-375575). McGill Epidemiology Seminar Series. 2026/11/23. Montréal, QC, Canada.  **[Invited speaker]**
+
+45. F Lamothe¹ & **J Boudreault**¹ (2026) [Surveillance des impacts sanitaires de la chaleur au Québec : innovations méthodologiques
+et résultats récents](https://calendrier.umontreal.ca/activite/surveillance-des-impacts-sanitaires-de-la-chaleur-au-quebec) Séminaire en surveillance de l'ESPUM. 2026/11/12. En ligne **[Invited speaker]**
 
 
 44. **J Boudreault**, L Mayer, G Allameh, C Truswell, D Perry, S Weichenthal, J Baumgartner (2026) [Estimating the effects of wildfires and extreme temperatures on pharmaceuticals claims in Canada](https://climatehealth.utoronto.ca/conference-panel-before-mortality-innovative-methods-for-assessing-climate-health-impacts/), 2026 Climate & Health conference. 2026/10/23. Toronto, ON, Canada.
