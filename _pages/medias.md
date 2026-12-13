@@ -12,7 +12,9 @@ My research was featured in :
 Text interviews
 -------------------
 
-* [Jérémie Boudreault est récipiendaire du Prix jeunesse en politique scientifique](https://nouvelles.ulaval.ca/2026/10/14/jeremie-boudreault-recoit-le-prix-jeunesse-en-politique-scientifique-et-dinnovation-24410606-720a-421f-89a1-ce2badc02071), Université Laval, 2026/10/01.
+* [Le diplômé de l’INRS Jérémie Boudreault reçoit le prix Jeunesse du CPSC](https://inrs.ca/linrs/nouvelles/actualites/le-diplome-de-linrs-jeremie-boudreault-recoit-le-prix-jeunesse-du-cpsc-pour-sa-proposition-de-politique-sur-la-chaleur-extreme-prix-et-distinctions/), Site web de l'INRS, 2026/12/04.
+* [Jérémie Boudreault reçoit le Prix jeunesse en politique scientifique](https://nouvelles.ulaval.ca/2026/10/14/jeremie-boudreault-recoit-le-prix-jeunesse-en-politique-scientifique-et-dinnovation-24410606-720a-421f-89a1-ce2badc02071), Université Laval, 2026/10/01.
+* [Jérémie Boudreault récipiendaire du Prix jeunesse en politique scientifique](https://www.fsg.ulaval.ca/faculte/actualites/jeremie-boudreault-recipiendaire-du-prix-jeunesse-en-politique-scientifique-et-dinnovation-5146), Faculté des sciences et de génie, 2026/10/01.
 * [Les médicaments aggravent-ils la mortalité lors des canicules ?](https://www.lexpress.fr/sciences-sante/sante/les-medicaments-aggravent-ils-la-mortalite-lors-des-canicules-enquete-sur-une-zone-dombre-DY32OYRWJBH3XBDGC3VLKGRSKU/), L'Express, 2025/09/09.
 * [Des médicaments augmenant les décès en période de chaleur](https://www.protegez-vous.ca/nouvelles/sante-et-alimentation/chaleurs-extremes-certains-medicaments-peuvent-augmenter-le-risque-de-deces), Protégez-vous, 2025/08/14.
 * [Chaleur extrême : Des médicaments associés à plus de décès](https://ici.radio-canada.ca/nouvelle/2182573/chaleur-medicaments-risque-deces-temperature), Radio-Canada, 2025/07/30.
@@ -42,6 +44,8 @@ Text interviews
 Radio interviews
 -------------------
 
+* [Rencontre avec Jérémie Boudreault, récipiendaire du prix jeunsse (partie 1)](https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2537221/mireille-rencontre-jeremie-boudreault-recipiendaire-prix-jeunesse-en-politiq), C'est encore mieux l'après-midi. ICI Québec. 2026/11/23.
+* [Rencontre avec Jérémie Boudreault, récipiendaire du prix jeunsse (partie 2)](https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2537248/mireille-rencontre-jeremie-boudreault-deuxieme-partie), C'est encore mieux l'après-midi. ICI Québec. 2026/11/23.
 * [Comment l’IA peut nous aider à affronter les chaleurs extrêmes](https://ici.radio-canada.ca/ohdio/premiere/emissions/point-du-jour/segments/rattrapage/2428314/comment-ia-peut-nous-aider-a-affronter-chaleurs-extremes), Point du jour. ICI Sasketchewan. 2026/07/15.
 * [Comment l’IA peut nous aider à affronter les chaleurs extrêmes](https://ici.radio-canada.ca/ohdio/premiere/emissions/le-matin-du-nord/segments/rattrapage/2428038/bulletin-nouvelles-regionales), Le matin du Nord. ICI Première-Thunder Bay. 2026/07/15.
 * [Comment l’IA peut nous aider à affronter les chaleurs extrêmes](https://ici.radio-canada.ca/ohdio/premiere/emissions/matins-sans-frontieres/segments/rattrapage/2428284/comment-ia-peut-nous-aider-a-affronter-chaleurs-extremes), Des matin sans frontières ICI Première-Windsor 2026/07/15.
@@ -65,6 +69,7 @@ Radio interviews
 TV interviews
 -------------------
 
+* [Rencontre avec Jérémie Boudreault, récipiendaire du prix jeunesse du CPSC](https://ici.radio-canada.ca/videos/18-1291434/episode-du-23-novembre-2026), Le téléjournal Québec, 2026/11/23.
 * [Une école internationale sur l'adaptation à la chaleur](https://www.youtube.com/watch?v=1AGNxft7-Dk), Le Téléjournal RDI, 2025/07/21.
 * [Les effets de la chaleur sur les populations vulnérables](https://www.tvaplus.ca/tva/le-tva-nouvelles-quebec), TVA Nouvelles, 2025/06/23.
 * [Le fardeau de la chaleur sur le système de santé](https://ici.radio-canada.ca/tele/decouverte/site/segments/reportage/1872309/changements-climatiques-chaleur-sante-soins), Découverte, Radio-Canada, 2024/10/06.
